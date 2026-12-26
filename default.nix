@@ -61,6 +61,8 @@ let
 
     pyrime = callPackage ./pkgs/development/python-modules/pyrime { };
     lsp-tree-sitter = callPackage ./pkgs/development/python-modules/lsp-tree-sitter { };
+    tree-sitter-autoconf = callPackage ./pkgs/development/python-modules/tree-sitter-autoconf { };
+    autotools-language-server = callPackage ./pkgs/development/python-modules/autotools-language-server { };
     tree-sitter-muttrc = callPackage ./pkgs/development/python-modules/tree-sitter-muttrc { };
     mutt-language-server = callPackage ./pkgs/development/python-modules/mutt-language-server { };
     tree-sitter-tmux = callPackage ./pkgs/development/python-modules/tree-sitter-tmux { };

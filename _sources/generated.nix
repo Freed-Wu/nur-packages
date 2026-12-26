@@ -159,10 +159,10 @@
   };
   zathura-language-server = {
     pname = "zathura-language-server";
-    version = "0.1.4";
+    version = "0.1.5";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/z/zathura_language_server/zathura_language_server-0.1.4.tar.gz";
-      sha256 = "sha256-OObdfFhsxacIZMUAfJLGI72FSdBdFJ48pjcLXdkKb6Q=";
+      url = "https://pypi.org/packages/source/z/zathura_language_server/zathura_language_server-0.1.5.tar.gz";
+      sha256 = "sha256-b1NNS71a2zxin58yZVsBo8qKzwypBy/Mr+CyW+gK88c=";
     };
   };
 }

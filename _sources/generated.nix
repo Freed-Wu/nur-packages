@@ -19,10 +19,10 @@
   };
   lsp-tree-sitter = {
     pname = "lsp-tree-sitter";
-    version = "0.2.20";
+    version = "0.2.21";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/l/lsp_tree_sitter/lsp_tree_sitter-0.2.20.tar.gz";
-      sha256 = "sha256-9zkH6sZiz8isYT91/9TTqbVo3e0ySWM3OADOGhvioUM=";
+      url = "https://pypi.org/packages/source/l/lsp_tree_sitter/lsp_tree_sitter-0.2.21.tar.gz";
+      sha256 = "sha256-5Oc3vjm/erzA6HChAClNCs5AvoHuW40nAFsdDJk2rpM=";
     };
   };
   manpager = {
@@ -78,18 +78,18 @@
   };
   termux-language-server = {
     pname = "termux-language-server";
-    version = "0.1.18";
+    version = "0.1.19";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/t/termux_language_server/termux_language_server-0.1.18.tar.gz";
-      sha256 = "sha256-Hq7FfZ1gPYMdDlO+RxgFRmcIWWaieDiB0bDXU786c8c=";
+      url = "https://pypi.org/packages/source/t/termux_language_server/termux_language_server-0.1.19.tar.gz";
+      sha256 = "sha256-dZ9IEkvDTxTkToHVYajs15cDqLrxobALYTIq1XxhsS8=";
     };
   };
   tmux-language-server = {
     pname = "tmux-language-server";
-    version = "0.1.2";
+    version = "0.1.3";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/t/tmux_language_server/tmux_language_server-0.1.2.tar.gz";
-      sha256 = "sha256-Mztpx1vh5+/SfHfj5+AY0D8NwQLSGFcAm7aw5r5S6AM=";
+      url = "https://pypi.org/packages/source/t/tmux_language_server/tmux_language_server-0.1.3.tar.gz";
+      sha256 = "sha256-DXOox/pTqi1jvlkWWk8u46owl/zNXp6LwJRYLE3L2QQ=";
     };
   };
   translate-shell = {

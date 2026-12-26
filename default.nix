@@ -73,7 +73,8 @@ let
     requirements-language-server =
       callPackage ./pkgs/development/python-modules/requirements-language-server
         { };
-    termux-language-server = callPackage ./pkgs/development/python-modules/termux-language-server { };
+    # datamodel-code-generator broken
+    # termux-language-server = callPackage ./pkgs/development/python-modules/termux-language-server { };
 
     sublime-syntax-language-server =
       callPackage ./pkgs/development/python-modules/sublime-syntax-language-server

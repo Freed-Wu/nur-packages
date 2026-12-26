@@ -46,10 +46,10 @@
   };
   mutt-language-server = {
     pname = "mutt-language-server";
-    version = "0.1.2";
+    version = "0.1.4";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/m/mutt_language_server/mutt_language_server-0.1.2.tar.gz";
-      sha256 = "sha256-YyuX+fr2hvajWyUIbFpTDC2T7QkwXPuQS4XxZex9XZ0=";
+      url = "https://pypi.org/packages/source/m/mutt_language_server/mutt_language_server-0.1.4.tar.gz";
+      sha256 = "sha256-ctQeSholCRD89ixwHoqZWTVYyREfszA3KXoSFDUuDwk=";
     };
   };
   pyrime = {
@@ -62,10 +62,10 @@
   };
   requirements-language-server = {
     pname = "requirements-language-server";
-    version = "0.1.5";
+    version = "0.1.6";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/r/requirements_language_server/requirements_language_server-0.1.5.tar.gz";
-      sha256 = "sha256-KLDYTGiUpwb/goAuXUw/rpqRV7UL47c3u6tM/GFpVXA=";
+      url = "https://pypi.org/packages/source/r/requirements_language_server/requirements_language_server-0.1.6.tar.gz";
+      sha256 = "sha256-VgzMccgkh0S8pC7SYHZ7CWdZcTz6noTO68Ynw9DjooM=";
     };
   };
   sublime-syntax-language-server = {
